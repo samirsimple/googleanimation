@@ -1,0 +1,47 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+}
+
+.box{
+    display: flex;
+    gap: 8px;
+}
+
+.dot{
+    background-color: black;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    animation: sakra 1.2s infinite ease-in-out;
+}
+
+@keyframes sakra{
+    0%,100%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-25px);
+    }
+}
+
+.dot:nth-child(1){
+    background-color: blue;
+    animation-delay: 0s;
+}
+.dot:nth-child(2){
+    background-color: yellow;
+    animation-delay: 0.1s;
+}
+.dot:nth-child(3){
+    background-color: red;
+    animation-delay: 0.2s;
+}
+.dot:nth-child(4){
+    background-color: green;
+    animation-delay: 0.3s;
+}
